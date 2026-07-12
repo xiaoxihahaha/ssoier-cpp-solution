@@ -3,8 +3,15 @@
 > WorkBuddy (CodeBuddy) Skill — C++ 信息学奥赛（OI）题解自动生成器
 >
 > **作者：小C**
-> **GitHub：https://github.com/xiaoxihahaha**
-> **微信：XWL362700（+V 联系）**
+>
+> | 平台 | 主页 |
+> |------|------|
+> | GitHub | https://github.com/xiaoxihahaha |
+> | 微信 | XWL362700（+V 联系） |
+> | CSDN | https://blog.csdn.net/xiaoxi_hahaha |
+> | 公众号 | 小C哈哈哈 |
+> | B站 | https://space.bilibili.com/369237646 |
+> | X (推特) | https://x.com/dashen9999 |
 
 给出一道 OJ 题目链接，自动抓取题目、分析解题思路、生成带注释的 C++ 参考代码，并输出结构化 Markdown 题解文件。
 
